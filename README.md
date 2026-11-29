@@ -1,3 +1,8 @@
+<p align="center">
+  <img width="300" src="https://github.com/user-attachments/assets/380f2812-eb87-4bbe-9fed-0c2c5133523c" />
+</p>
+
+
 hello!! Please look at my guns.lol profile, it has almost all my socials! ~ 💜
 - https://guns.lol/agathaharkness
 Thingsbook ~
