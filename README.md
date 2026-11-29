@@ -10,7 +10,11 @@
 - https://www.thbk.me/@randommistyy
 </details>
 
-
+<details>
+<summary>DNI</summary>
+<ul><li>MAGA</li>
+<li>Homophobic, racist, transphobic, zionist, zoophile, pedophile, creep in general</li></ul> <li>Will hate on interests for no reason, just to say something</li> <li>Super competitive</li> <li>Anti-yumeshipping</li> <li>Always puts down other people, doesn't allow anyone to be excited</li> <li>Discerns an interest for being “too childish”</li> <li>Pro-AI</li> <li>Anti-Choice (“Pro-Life”)</li> <li>Disrespects boundaries, and thinks setting boundaries is rude</li> <li>Darkshippers, and Proshippers that enable Darkshippers (unless you're trying to change your ways) </li> <li>Always has to bring up that they're a bigger fan of a character/media I like, whenever I bring up how much I love said character/media</li> <li>MALE romantic Agatha Harkness yumeshippers (platonic/familial and FEMALE romantic yumeshippers are fine)</li> <li>Spreads false info about other people purposefully</li>
+</details>
 
 - DNI list : https://www.dropbox.com/scl/fi/ta5txcuxoy0y6z5mvh00g/DNI-LIST.paper?rlkey=0dr9o1murbq2iluppo2oe5jtq&st=i5ssf6jt&dl=0
 
