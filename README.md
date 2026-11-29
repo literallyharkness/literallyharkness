@@ -2,7 +2,7 @@
   <img width="400" src="https://github.com/user-attachments/assets/380f2812-eb87-4bbe-9fed-0c2c5133523c" />
 </p>
 -----------------------------------------------------------------------------------------------------
-<img align="left" width="400" src="https://github.com/user-attachments/assets/bda87e1c-69d6-45a6-b357-65b4b03c12a8" />
+<img align="left" width="500" src="https://github.com/user-attachments/assets/bda87e1c-69d6-45a6-b357-65b4b03c12a8" />
 
 <details>
 <summary>Socials!!</summary>
@@ -16,9 +16,8 @@
 <li>Homophobic, racist, transphobic, zionist, zoophile, pedophile, creep in general</li></ul> <li>Will hate on interests for no reason, just to say something</li> <li>Super competitive</li> <li>Anti-yumeshipping</li> <li>Always puts down other people, doesn't allow anyone to be excited</li> <li>Discerns an interest for being “too childish”</li> <li>Pro-AI</li> <li>Anti-Choice (“Pro-Life”)</li> <li>Disrespects boundaries, and thinks setting boundaries is rude</li> <li>Darkshippers, and Proshippers that enable Darkshippers (unless you're trying to change your ways) </li> <li>Always has to bring up that they're a bigger fan of a character/media I like, whenever I bring up how much I love said character/media</li> <li>MALE romantic Agatha Harkness yumeshippers (platonic/familial and FEMALE romantic yumeshippers are fine)</li> <li>Spreads false info about other people purposefully</li>
 </details>
 
-- DNI list : https://www.dropbox.com/scl/fi/ta5txcuxoy0y6z5mvh00g/DNI-LIST.paper?rlkey=0dr9o1murbq2iluppo2oe5jtq&st=i5ssf6jt&dl=0
 
-- any tips on how to customize my github are appreciated!!
+-----------------------------------------------------------------------------------------------------
 
 - 15, she/him, demisexual lesbian!
   
