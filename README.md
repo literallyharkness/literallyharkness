@@ -23,5 +23,14 @@
   
 - im shy and may not be super expressive or go up to you unless i know you well or you have a skin of a character i like - please don't be offended! i love meeting new people : }
 
-  recognized by @marvelous-pt , @juminotown , @pt-everypony , and @THE-TEMPIST as the agatha harkness of ponytown!
+-----------------------------------------------------------------------------------------------------
 
+<p align="center">
+  <img width="500" src="https://github.com/user-attachments/assets/1ff22698-1700-497a-9ed4-7b3bed28b520" />
+</p>
+
+
+  <details>
+<summary>the agatha of ponytown</summary>
+@marvelous-pt , @juminotown , @pt-everypony , @THE-TEMPIST
+</details>
