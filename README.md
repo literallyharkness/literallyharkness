@@ -1,7 +1,8 @@
 <p align="center">
   <img width="400" src="https://github.com/user-attachments/assets/380f2812-eb87-4bbe-9fed-0c2c5133523c" />
 </p>
------------------------------------------------------------------------------------------------------
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1000&color=9853F7&width=435&lines=%22don't+you+dare+feel+guilty+about+your+talent.%22;%22you+survived+like+witches+have+for+centuries.%22" alt="Typing SVG" /></a>
+
 <img align="left" width="500" src="https://github.com/user-attachments/assets/bda87e1c-69d6-45a6-b357-65b4b03c12a8" />
 
 <details>
