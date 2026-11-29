@@ -4,12 +4,13 @@
 -----------------------------------------------------------------------------------------------------
 <img align="left" width="400" src="https://github.com/user-attachments/assets/bda87e1c-69d6-45a6-b357-65b4b03c12a8" />
 
-
-
-hello!! Please look at my guns.lol profile, it has almost all my socials! ~ 💜
+<details>
+<summary>Socials!!</summary>
 - https://guns.lol/agathaharkness
-Thingsbook ~
 - https://www.thbk.me/@randommistyy
+</details>
+
+
 
 - DNI list : https://www.dropbox.com/scl/fi/ta5txcuxoy0y6z5mvh00g/DNI-LIST.paper?rlkey=0dr9o1murbq2iluppo2oe5jtq&st=i5ssf6jt&dl=0
 
