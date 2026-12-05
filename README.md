@@ -33,5 +33,6 @@
 
   <details>
 <summary>the agatha of ponytown</summary>
-@marvelous-pt , @juminotown , @pt-everypony , @THE-TEMPIST , @Knox-Event
+
+    @marvelous-pt , @juminotown , @pt-everypony , @THE-TEMPIST , @Knox-Event , @piddlesjet
 </details>
