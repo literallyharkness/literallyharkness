@@ -24,6 +24,8 @@
   
 - im shy and may not be super expressive or go up to you unless i know you well or you have a skin of a character i like - please don't be offended! i love meeting new people : }
 
+- color my tree!! : https://colormytree.me/2026/01M8Y7G066MBQPW386ECTVH4YE
+
 -----------------------------------------------------------------------------------------------------
 
 <p align="center">
