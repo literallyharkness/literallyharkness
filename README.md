@@ -9,6 +9,7 @@
 <summary>Socials!!</summary>
 - https://guns.lol/agathaharkness
 - https://www.thbk.me/@randommistyy
+- https://sprout.spot/canvas/6a72c168fbd7b814e96f14e6
 </details>
 
 <details>
